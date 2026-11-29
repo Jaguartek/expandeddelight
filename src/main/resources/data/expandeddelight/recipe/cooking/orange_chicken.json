@@ -7,7 +7,7 @@
   "experience": 1.0,
   "ingredients": [
     "expandeddelight:orange",
-    "minecraft:chicken",
+    "#expandeddelight:raw_chicken",
     "farmersdelight:rice",
     "minecraft:sugar",
     "expandeddelight:chili_pepper"

@@ -7,6 +7,7 @@ public class EDEvents {
         MilkGoatEvent.init();
         EDLootEvents.init();
         FruitPlaceEvent.init();
+        MelonJuiceEvent.init();
     }
 
 }
