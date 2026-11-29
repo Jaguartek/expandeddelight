@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "expandeddelight:buffalo_sauce",
+    "#c:foods/cheese",
+    "#c:foods/cheese",
+    "#c:foods/cheese",
+    "farmersdelight:wheat_dough",
+    "#expandeddelight:raw_chicken",
+    "#expandeddelight:raw_chicken"
+  ],
+  "result": {
+    "count": 1,
+    "id": "expandeddelight:uncooked_buffalo_chicken_pizza"
+  }
+}

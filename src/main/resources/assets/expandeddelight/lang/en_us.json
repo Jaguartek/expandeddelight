@@ -125,5 +125,10 @@
   "item.expandeddelight.fruit_smoothie": "Fruit Smoothie",
   "item.expandeddelight.sundae": "Sundae",
   "item.expandeddelight.lemon_meringue_pie_slice": "Slice of Lemon Meringue Pie",
-  "block.expandeddelight.lemon_meringue_pie": "Lemon Meringue Pie"
+  "block.expandeddelight.lemon_meringue_pie": "Lemon Meringue Pie",
+  "item.expandeddelight.buffalo_sauce": "Buffalo Sauce",
+  "item.expandeddelight.buffalo_chicken": "Buffalo Chicken",
+  "item.expandeddelight.uncooked_buffalo_chicken_pizza": "Uncooked Buffalo Chicken Pizza",
+  "item.expandeddelight.buffalo_chicken_pizza_slice": "Slice of Buffalo Chicken Pizza",
+  "block.expandeddelight.buffalo_chicken_pizza": "Buffalo Chicken Pizza"
 }

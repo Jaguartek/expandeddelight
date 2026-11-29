@@ -142,6 +142,11 @@ public class EDItems {
     public static Supplier<Item> UNCOOKED_PEPPERONI_PIZZA;
     public static Supplier<Item> PEPPERONI_PIZZA;
     public static Supplier<Item> PEPPERONI_PIZZA_SLICE;
+    public static Supplier<Item> BUFFALO_SAUCE;
+    public static Supplier<Item> BUFFALO_CHICKEN;
+    public static Supplier<Item> UNCOOKED_BUFFALO_CHICKEN_PIZZA;
+    public static Supplier<Item> BUFFALO_CHICKEN_PIZZA;
+    public static Supplier<Item> BUFFALO_CHICKEN_PIZZA_SLICE;
     public static Supplier<Item> HONEYED_GOAT_CHEESE_TART;
     public static Supplier<Item> HONEYED_GOAT_CHEESE_TART_SLICE;
     public static Supplier<Item> LEMON_MERINGUE_PIE;
@@ -266,6 +271,11 @@ public class EDItems {
         UNCOOKED_PEPPERONI_PIZZA = registerWithTab("uncooked_pepperoni_pizza", () -> new Item(basicItem()));
         PEPPERONI_PIZZA = registerWithTab("pepperoni_pizza", () -> new BlockItem(EDBlocks.PEPPERONI_PIZZA.get(), basicItem().useBlockDescriptionPrefix()));
         PEPPERONI_PIZZA_SLICE = registerWithTab("pepperoni_pizza_slice", () -> new Item(pizzaSliceItem(7, 0.6f)));
+        BUFFALO_SAUCE = registerWithTab("buffalo_sauce", () -> new Item(basicItem().craftRemainder(Items.BOWL)));
+        BUFFALO_CHICKEN = registerWithTab("buffalo_chicken", () -> new ConsumableItem(mealItem(12, 0.9f)));
+        UNCOOKED_BUFFALO_CHICKEN_PIZZA = registerWithTab("uncooked_buffalo_chicken_pizza", () -> new Item(basicItem()));
+        BUFFALO_CHICKEN_PIZZA = registerWithTab("buffalo_chicken_pizza", () -> new BlockItem(EDBlocks.BUFFALO_CHICKEN_PIZZA.get(), basicItem().useBlockDescriptionPrefix()));
+        BUFFALO_CHICKEN_PIZZA_SLICE = registerWithTab("buffalo_chicken_pizza_slice", () -> new Item(pizzaSliceItem(7, 0.6f)));
         HONEYED_GOAT_CHEESE_TART = registerWithTab("honeyed_goat_cheese_tart", () -> new BlockItem(EDBlocks.HONEYED_GOAT_CHEESE_TART.get(), basicItem().useBlockDescriptionPrefix()));
         HONEYED_GOAT_CHEESE_TART_SLICE = registerWithTab("honeyed_goat_cheese_tart_slice", () -> new Item(pieSliceItem(4, 0.5f)));
 

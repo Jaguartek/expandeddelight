@@ -1,0 +1,17 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "count": 1,
+    "id": "minecraft:bowl"
+  },
+  "experience": 0.4,
+  "ingredients": [
+    "#c:foods/milk",
+    "#c:crops/chili_pepper"
+  ],
+  "recipe_book_tab": "misc",
+  "result": {
+    "count": 1,
+    "id": "expandeddelight:buffalo_sauce"
+  }
+}

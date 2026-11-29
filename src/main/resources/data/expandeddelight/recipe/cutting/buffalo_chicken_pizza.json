@@ -1,0 +1,15 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    "expandeddelight:buffalo_chicken_pizza"
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 4,
+        "id": "expandeddelight:buffalo_chicken_pizza_slice"
+      }
+    }
+  ],
+  "tool": "#c:tools/knife"
+}
