@@ -1,6 +1,10 @@
 {
   "values": [
     "minecraft:bread",
-    "#c:foods/bread"
+    "#c:foods/bread",
+    {
+      "id": "moredelight:bread_slice",
+      "required": false
+    }
   ]
 }
