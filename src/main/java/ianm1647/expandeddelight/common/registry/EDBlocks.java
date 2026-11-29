@@ -58,6 +58,7 @@ public class EDBlocks {
     public static Supplier<Block> SAUSAGE_PIZZA;
     public static Supplier<Block> PEPPERONI_PIZZA;
     public static Supplier<Block> BUFFALO_CHICKEN_PIZZA;
+    public static Supplier<Block> MEAT_LOVERS_PIZZA;
     public static Supplier<Block> HONEYED_GOAT_CHEESE_TART;
 
     public EDBlocks() {}
@@ -135,6 +136,8 @@ public class EDBlocks {
                 () -> new PieBlock(RegUtils.blockPropsCopy(Blocks.CAKE), () -> EDItems.PEPPERONI_PIZZA_SLICE.get()));
         BUFFALO_CHICKEN_PIZZA = RegUtils.regBlock("buffalo_chicken_pizza",
                 () -> new PieBlock(RegUtils.blockPropsCopy(Blocks.CAKE), () -> EDItems.BUFFALO_CHICKEN_PIZZA_SLICE.get()));
+        MEAT_LOVERS_PIZZA = RegUtils.regBlock("meat_lovers_pizza",
+                () -> new PieBlock(RegUtils.blockPropsCopy(Blocks.CAKE), () -> EDItems.MEAT_LOVERS_PIZZA_SLICE.get()));
         HONEYED_GOAT_CHEESE_TART = RegUtils.regBlock("honeyed_goat_cheese_tart",
                 () -> new PieBlock(RegUtils.blockPropsCopy(Blocks.CAKE), () -> EDItems.HONEYED_GOAT_CHEESE_TART_SLICE.get()));
 

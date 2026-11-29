@@ -130,5 +130,8 @@
   "item.expandeddelight.buffalo_chicken": "Buffalo Chicken Wings",
   "item.expandeddelight.uncooked_buffalo_chicken_pizza": "Uncooked Buffalo Chicken Pizza",
   "item.expandeddelight.buffalo_chicken_pizza_slice": "Slice of Buffalo Chicken Pizza",
-  "block.expandeddelight.buffalo_chicken_pizza": "Buffalo Chicken Pizza"
+  "block.expandeddelight.buffalo_chicken_pizza": "Buffalo Chicken Pizza",
+  "item.expandeddelight.uncooked_meat_lovers_pizza": "Uncooked Meat Lover's Pizza",
+  "item.expandeddelight.meat_lovers_pizza_slice": "Slice of Meat Lover's Pizza",
+  "block.expandeddelight.meat_lovers_pizza": "Meat Lover's Pizza"
 }

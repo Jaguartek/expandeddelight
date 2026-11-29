@@ -147,6 +147,9 @@ public class EDItems {
     public static Supplier<Item> UNCOOKED_BUFFALO_CHICKEN_PIZZA;
     public static Supplier<Item> BUFFALO_CHICKEN_PIZZA;
     public static Supplier<Item> BUFFALO_CHICKEN_PIZZA_SLICE;
+    public static Supplier<Item> UNCOOKED_MEAT_LOVERS_PIZZA;
+    public static Supplier<Item> MEAT_LOVERS_PIZZA;
+    public static Supplier<Item> MEAT_LOVERS_PIZZA_SLICE;
     public static Supplier<Item> HONEYED_GOAT_CHEESE_TART;
     public static Supplier<Item> HONEYED_GOAT_CHEESE_TART_SLICE;
     public static Supplier<Item> LEMON_MERINGUE_PIE;
@@ -276,6 +279,9 @@ public class EDItems {
         UNCOOKED_BUFFALO_CHICKEN_PIZZA = registerWithTab("uncooked_buffalo_chicken_pizza", () -> new Item(basicItem()));
         BUFFALO_CHICKEN_PIZZA = registerWithTab("buffalo_chicken_pizza", () -> new BlockItem(EDBlocks.BUFFALO_CHICKEN_PIZZA.get(), basicItem().useBlockDescriptionPrefix()));
         BUFFALO_CHICKEN_PIZZA_SLICE = registerWithTab("buffalo_chicken_pizza_slice", () -> new Item(pizzaSliceItem(7, 0.6f)));
+        UNCOOKED_MEAT_LOVERS_PIZZA = registerWithTab("uncooked_meat_lovers_pizza", () -> new Item(basicItem()));
+        MEAT_LOVERS_PIZZA = registerWithTab("meat_lovers_pizza", () -> new BlockItem(EDBlocks.MEAT_LOVERS_PIZZA.get(), basicItem().useBlockDescriptionPrefix()));
+        MEAT_LOVERS_PIZZA_SLICE = registerWithTab("meat_lovers_pizza_slice", () -> new Item(pizzaSliceItem(8, 0.7f)));
         HONEYED_GOAT_CHEESE_TART = registerWithTab("honeyed_goat_cheese_tart", () -> new BlockItem(EDBlocks.HONEYED_GOAT_CHEESE_TART.get(), basicItem().useBlockDescriptionPrefix()));
         HONEYED_GOAT_CHEESE_TART_SLICE = registerWithTab("honeyed_goat_cheese_tart_slice", () -> new Item(pieSliceItem(4, 0.5f)));
 
