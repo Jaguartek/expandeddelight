@@ -286,12 +286,12 @@ public class EDItems {
         CINNAMON_RICE = registerWithTab("cinnamon_rice", () -> new Item(foodItem(7, 0.5f).craftRemainder(Items.BOWL)));
         CINNAMON_APPLES = registerWithTab("cinnamon_apples", () -> new Item(foodItem(7, 0.5f).craftRemainder(Items.BOWL)));
 
-        APPLE_JUICE = registerWithTab("apple_juice", () -> new Item(drinkItem(1, 1.2f, MobEffects.SPEED)));
-        SWEET_BERRY_JUICE = registerWithTab("sweet_berry_juice", () -> new Item(drinkItem(1, 1.2f, MobEffects.HEALTH_BOOST)));
-        GLOW_BERRY_JUICE = registerWithTab("glow_berry_juice", () -> new Item(drinkItem(1, 1.2f, MobEffects.NIGHT_VISION)));
-        CRANBERRY_JUICE = registerWithTab("cranberry_juice", () -> new Item(drinkItem(1, 1.2f, MobEffects.ABSORPTION)));
-        ORANGE_JUICE = registerWithTab("orange_juice", () -> new Item(drinkItem(1, 1.2f, MobEffects.REGENERATION)));
-        CHERRY_JUICE = registerWithTab("cherry_juice", () -> new Item(drinkItem(1, 1.2f, MobEffects.LUCK)));
+        APPLE_JUICE = registerWithTab("apple_juice", () -> new Item(drinkItem(1, 1.2f, MobEffects.SPEED, 600)));
+        SWEET_BERRY_JUICE = registerWithTab("sweet_berry_juice", () -> new Item(drinkItem(1, 1.2f, MobEffects.HEALTH_BOOST, 600)));
+        GLOW_BERRY_JUICE = registerWithTab("glow_berry_juice", () -> new Item(drinkItem(1, 1.2f, MobEffects.NIGHT_VISION, 600)));
+        CRANBERRY_JUICE = registerWithTab("cranberry_juice", () -> new Item(drinkItem(1, 1.2f, MobEffects.ABSORPTION, 600)));
+        ORANGE_JUICE = registerWithTab("orange_juice", () -> new Item(drinkItem(1, 1.2f, MobEffects.REGENERATION, 600)));
+        CHERRY_JUICE = registerWithTab("cherry_juice", () -> new Item(drinkItem(1, 1.2f, MobEffects.LUCK, 600)));
 
         SWEET_BERRY_JELLY = registerWithTab("sweet_berry_jelly", () -> new JellyItem(jellyItem(3, 0.6f, MobEffects.HEALTH_BOOST), true));
         GLOW_BERRY_JELLY = registerWithTab("glow_berry_jelly", () -> new JellyItem(jellyItem(3, 0.6f, MobEffects.NIGHT_VISION), true));
@@ -344,8 +344,12 @@ public class EDItems {
     }
 
     public static Item.Properties drinkItem(int nutrition, float saturation, Holder<MobEffect> effect) {
+        return drinkItem(nutrition, saturation, effect, 200);
+    }
+
+    public static Item.Properties drinkItem(int nutrition, float saturation, Holder<MobEffect> effect, int durationTicks) {
         return basicItem().craftRemainder(Items.GLASS_BOTTLE).usingConvertsTo(Items.GLASS_BOTTLE).stacksTo(16)
-                .food(food(nutrition, saturation), consumable(Consumables.defaultDrink(), effect, 200));
+                .food(food(nutrition, saturation), consumable(Consumables.defaultDrink(), effect, durationTicks));
     }
 
     public static Item.Properties jellyItem(int nutrition, float saturation, Holder<MobEffect> effect) {

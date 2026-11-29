@@ -23,7 +23,7 @@ public class MelonJuiceEvent {
                     Consumable old = builder.build().get(DataComponents.CONSUMABLE);
                     if (old == null) return;
                     List<ConsumeEffect> effects = new ArrayList<>(old.onConsumeEffects());
-                    effects.add(new ApplyStatusEffectsConsumeEffect(new MobEffectInstance(MobEffects.RESISTANCE, 200, 0), 1.0f));
+                    effects.add(new ApplyStatusEffectsConsumeEffect(new MobEffectInstance(MobEffects.RESISTANCE, 600, 0), 1.0f));
                     builder.set(DataComponents.CONSUMABLE, new Consumable(old.consumeSeconds(), old.animation(), old.sound(), old.hasConsumeParticles(), effects));
                 }));
     }
